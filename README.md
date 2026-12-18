@@ -1,9 +1,5 @@
 # AI Resume Screening System
 
-## Live Demo
-
-[Open the AI Resume Screening System](http://150.50.1.39:5000/)
-
 A Flask-based educational resume screening application. Paste a job description, upload multiple PDF/DOCX/TXT resumes, compare detected skills and basic text similarity, rank candidates, and export a CSV report.
 
 ## Features
@@ -23,8 +19,10 @@ A Flask-based educational resume screening application. Paste a job description,
 3. Open the extracted project folder (the one containing `app.py`, `templates`, `static`, and `requirements.txt`).
 4. Double-click `START_PROJECT.bat`.
 5. Wait for package installation and the server startup message.
-6. Open the [AI Resume Screening System](http://150.50.1.39:5000/) in your browser.
+6. Open **http://127.0.0.1:5000** in your browser. This local address works on the same Windows computer while the Flask server is running.
 7. Keep the terminal window open while using the app. Press Ctrl+C to stop it.
+
+> Note: `http://150.50.1.39:5000/` is not a guaranteed public/live link. It will only work if a server is running at that address, listening on port 5000, and network/firewall settings allow access. For public access, deploy the app to a hosting service such as Render and use the URL provided by that service.
 
 ### Run manually
 
