@@ -23,7 +23,7 @@ A Flask-based educational resume screening application. Paste a job description,
 3. Open the extracted project folder (the one containing `app.py`, `templates`, `static`, and `requirements.txt`).
 4. Double-click `START_PROJECT.bat`.
 5. Wait for package installation and the server startup message.
-6. Open http://127.0.0.1:5000 in your browser when running the app locally.
+6. Open the [AI Resume Screening System](http://150.50.1.39:5000/) in your browser.
 7. Keep the terminal window open while using the app. Press Ctrl+C to stop it.
 
 ### Run manually
